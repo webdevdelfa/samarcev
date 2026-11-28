@@ -1,0 +1,47 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    margin: 0px;
+}
+
+h1,
+h2,
+h3 {
+    margin: 0px;
+}
+
+
+.wrapper {
+    background: url(images/img1.svg) center/contain, url(images/img2.svg) #f2c6cc;
+    height: 100%;
+}
+
+.title,
+.text {
+    color: #c54141;
+}
+
+
+
+.link {
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #c45353;
+    width: 200px;
+    display: inline-block;
+    text-align: center;
+    padding: 10px 5px;
+    border-radius: 20px;
+    transition: all 0.4s;
+}
+
+.link:hover {
+    background-color: brown;
+}
