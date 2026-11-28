@@ -1,0 +1,8 @@
+.wrapper {
+    background: url(https://otkrytki.by/images/cards/kartinka-s-rozami-na-den-materi.jpg) center/contain, url() #ff0022;
+    height: 100%;
+    font-family: "Roboto", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

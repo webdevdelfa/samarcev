@@ -21,11 +21,61 @@ h3 {
 .wrapper {
     background: url(images/img1.svg) center/contain, url(images/img2.svg) #f2c6cc;
     height: 100%;
+    font-family: "Roboto", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
+
+.congratulation {
+    max-width: 500px;
+    padding: 20px;
+    text-align: center;
+    animation: cardAppear 2s ease-out;
+}
+
+@keyframes cardAppear {
+    0% {
+        opacity: 0;
+        transform: scale(0.9S);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+
+
+
+
 
 .title,
 .text {
     color: #c54141;
+}
+
+
+.title {
+    animation: textApper 1.5s both;
+    animation-delay: 1s;
+}
+
+
+
+@keyframes textAppear {
+    0% {
+        opacity: 0;
+        transform: translateY(20xp);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(0);
+    }
+
 }
 
 
@@ -40,8 +90,92 @@ h3 {
     padding: 10px 5px;
     border-radius: 20px;
     transition: all 0.4s;
+    animation: pulse 5s infinite;
+
+}
+
+
+
+
+.link:hover {
+    animation: принять поздравление;
+    transform: scale(1.08);
+
+    .btn {
+        padding: 10px 20px;
+        cursor: pointer;
+    }
+
+    .btn .text-hover {
+        display: none;
+    }
+
+    .btn:hover .text-default {
+        display: none;
+    }
+
+    .btn:hover .text-hover {
+        display: inline;
+    }
+
+
+
+
+}
+
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        box-shadow: 0 0 0 0 rgba(203, 93, 93, 0.514);
+    }
+
+    50% {
+        box-shadow: 0 0 0 10px rgba(203, 93, 93, 0.514);
+
+    }
+}
+
+
+.cell .text-hover {
+    display: none;
+}
+
+.cell:hover .text-default {
+    display: none;
+}
+
+.cell:hover .text-hover {
+    display: inline;
+}
+
+
+
+.link {
+    position: relative;
+
+
+}
+
+.link::after {
+    content: attr(data-hover);
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
 }
 
 .link:hover {
-    background-color: brown;
+    color: transparent #c45353;
+
+
+}
+
+.link:hover::after {
+    opacity: 1;
+    color:
 }
